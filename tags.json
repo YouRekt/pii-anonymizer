@@ -1,1 +1,27 @@
-[{"id":1,"name":"NAME","color":"red-11"},{"id":2,"name":"SURNAME","color":"blue-11"},{"id":3,"name":"AGE","color":"light-green-11"},{"id":4,"name":"DATE-OF-BIRTH","color":"deep-orange-11"},{"id":5,"name":"DATE","color":"pink-11"},{"id":6,"name":"SEX","color":"light-blue-11"},{"id":7,"name":"RELIGION","color":"lime-11"},{"id":8,"name":"POLITICAL-VIEW","color":"brown-11"},{"id":9,"name":"ETHNICITY","color":"purple-11"},{"id":10,"name":"SEXUAL-ORIENTATION","color":"cyan-11"},{"id":11,"name":"HEALTH","color":"yellow-11"},{"id":12,"name":"RELATIVE","color":"grey-11"},{"id":13,"name":"CITY","color":"deep-purple-11"},{"id":14,"name":"ADDRESS","color":"teal-11"},{"id":15,"name":"EMAIL","color":"amber-11"},{"id":16,"name":"PHONE","color":"blue-grey-11"},{"id":17,"name":"PESEL","color":"indigo-11"},{"id":18,"name":"DOCUMENT-NUMBER","color":"green-11"},{"id":19,"name":"COMPANY","color":"orange-11"},{"id":20,"name":"SCHOOL-NAME","color":"red-11"},{"id":21,"name":"JOB-TITLE","color":"blue-11"},{"id":22,"name":"BANK-ACCOUNT","color":"light-green-11"},{"id":23,"name":"CREDIT-CARD-NUMBER","color":"deep-orange-11"},{"id":24,"name":"USERNAME","color":"pink-11"},{"id":25,"name":"SECRET","color":"light-blue-11"}]
+[
+	{ "id": 1, "name": "NAME", "color": "red-11" },
+	{ "id": 2, "name": "SURNAME", "color": "blue-11" },
+	{ "id": 3, "name": "AGE", "color": "light-green-11" },
+	{ "id": 4, "name": "DATE-OF-BIRTH", "color": "deep-orange-11" },
+	{ "id": 5, "name": "DATE", "color": "pink-11" },
+	{ "id": 6, "name": "SEX", "color": "light-blue-11" },
+	{ "id": 7, "name": "RELIGION", "color": "lime-11" },
+	{ "id": 8, "name": "POLITICAL-VIEW", "color": "brown-11" },
+	{ "id": 9, "name": "ETHNICITY", "color": "purple-11" },
+	{ "id": 10, "name": "SEXUAL-ORIENTATION", "color": "cyan-11" },
+	{ "id": 11, "name": "HEALTH", "color": "yellow-11" },
+	{ "id": 12, "name": "RELATIVE", "color": "grey-11" },
+	{ "id": 13, "name": "CITY", "color": "deep-purple-11" },
+	{ "id": 14, "name": "ADDRESS", "color": "teal-11" },
+	{ "id": 15, "name": "EMAIL", "color": "amber-11" },
+	{ "id": 16, "name": "PHONE", "color": "blue-grey-11" },
+	{ "id": 17, "name": "PESEL", "color": "indigo-11" },
+	{ "id": 18, "name": "DOCUMENT-NUMBER", "color": "green-11" },
+	{ "id": 19, "name": "COMPANY", "color": "orange-11" },
+	{ "id": 20, "name": "SCHOOL-NAME", "color": "red-11" },
+	{ "id": 21, "name": "JOB-TITLE", "color": "blue-11" },
+	{ "id": 22, "name": "BANK-ACCOUNT", "color": "light-green-11" },
+	{ "id": 23, "name": "CREDIT-CARD-NUMBER", "color": "deep-orange-11" },
+	{ "id": 24, "name": "USERNAME", "color": "pink-11" },
+	{ "id": 25, "name": "SECRET", "color": "light-blue-11" }
+]

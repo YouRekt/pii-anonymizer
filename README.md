@@ -29,8 +29,8 @@ We have packaged our solution as a standalone, pip-installable Python library lo
 1.  **Clone the repository:**
 
     ```bash
-    git clone https://github.com/DjDister/hacknation.git
-    cd hacknation/nask/ner/pii_anonymizer_lib
+    git clone https://github.com/YouRekt/pii-anonymizer.git
+    cd pii-anonymizer/pii_anonymizer_lib
     ```
 
 2.  **Install via pip:**
@@ -44,7 +44,7 @@ We have packaged our solution as a standalone, pip-installable Python library lo
 2.  Upload `annotations.json` and run the training.
 3.  Download the resulting `my_ner_model.zip`.
 4.  Unzip it and place the contents into:
-    `hacknation/nask/ner/pii_anonymizer_lib/pii_anonymizer/model/`
+    `pii-anonymizer/pii_anonymizer_lib/pii_anonymizer/model/`
 
 ### Usage Example
 
