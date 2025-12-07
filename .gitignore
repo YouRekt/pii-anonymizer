@@ -1,0 +1,9 @@
+venv/
+__pycache__/
+*.pyc
+*.spacy
+nask_train/
+.env
+.vscode/
+.idea/
+model/
